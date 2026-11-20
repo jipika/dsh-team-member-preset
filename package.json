@@ -8,7 +8,8 @@
   "files": [
     "lib/index.js",
     "README.md",
-    "assets/"
+    "assets/",
+    "cordis.patch.yml"
   ],
   "keywords": [
     "dsh",
@@ -16,5 +17,10 @@
     "deepseek-harness",
     "agent-teams",
     "agent-preset"
-  ]
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
 }
